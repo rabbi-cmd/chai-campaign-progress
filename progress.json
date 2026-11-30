@@ -2,8 +2,8 @@
   "raisedCents": 0,
   "matchCents": 0,
   "totalCents": 0,
-  "goalCents": 21800000,
-  "poolCents": 10900000,
+  "goalCents": 18000000,
+  "poolCents": 9000000,
   "giftCount": 0,
   "donorCount": 0,
   "matchers": [
@@ -12,7 +12,7 @@
       "tier": "Founder"
     }
   ],
-  "updatedAt": "2026-11-16T15:04:06-05:00",
+  "updatedAt": "2026-11-30T12:56:00-05:00",
   "campaign": {
     "startAt": "2026-12-15T09:00:00-05:00",
     "endAt": "2026-12-16T21:00:00-05:00"
