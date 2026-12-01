@@ -1,0 +1,10 @@
+TEMPORARY TEST WINDOW (do not use this for the real launch)
+
+progress.json campaign.startAt is currently 2026-12-01T14:00:00-05:00
+(December 1, 2026 2:00 PM ET) so the Double Impact campaign can run live for testing.
+
+Revert before the real launch to:
+  startAt: 2026-12-15T09:00:00-05:00   (December 15, 2026 9:00 AM ET)
+  endAt:   2026-12-16T21:00:00-05:00   (unchanged; December 16, 2026 9:00 PM ET)
+
+Matchers and totals are unrelated to this revert.
