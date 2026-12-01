@@ -9,10 +9,18 @@
   "matchers": [
     {
       "name": "Jessica & David Baazov",
-      "tier": "Founder"
+      "tier": "Visionary"
+    },
+    {
+      "name": "Wendy & Matthew Maschler",
+      "tier": "Pillar"
+    },
+    {
+      "name": "Natalie & Serge Abecassis",
+      "tier": "Partner"
     }
   ],
-  "updatedAt": "2026-11-30T12:56:00-05:00",
+  "updatedAt": "2026-12-01T14:36:00-05:00",
   "campaign": {
     "startAt": "2026-12-15T09:00:00-05:00",
     "endAt": "2026-12-16T21:00:00-05:00"
