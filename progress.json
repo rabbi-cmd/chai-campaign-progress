@@ -12,15 +12,19 @@
       "tier": "Visionary"
     },
     {
-      "name": "The Itzkovitz Families",
-      "tier": "Visionary"
-    },
-    {
       "name": "Wendy & Matthew Maschler",
       "tier": "Pillar"
     },
     {
       "name": "Natalie & Serge Abecassis",
+      "tier": "Partner"
+    },
+    {
+      "name": "Cara & George Itzkovitz",
+      "tier": "Partner"
+    },
+    {
+      "name": "Lauren & Ethan Itzkovitz",
       "tier": "Partner"
     }
   ],
