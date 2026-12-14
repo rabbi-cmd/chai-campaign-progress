@@ -2,7 +2,7 @@
   "note": "Public config for the Double Impact live feed (api/feed on Vercel). No secrets and no anonymous donor names belong here. donorPrefs: contribution id -> {anonymous:true} or {anonymous:false, publicName}. includeContributionIds: Donate page gifts the Rabbi said to count. excludeContributionIds / excludeAmountsCents: test gifts. Amounts in cents.",
   "goalCents": 20000000,
   "poolCents": 10000000,
-  "showFrom": "2026-12-15T09:00:00-05:00",
+  "showFrom": "2026-12-01T14:00:00-05:00",
   "startAt": "2026-12-01T14:00:00-05:00",
   "endAt": "2026-12-16T21:00:00-05:00",
   "pageDescriptionPrefix": "Power a Year of Jewish Life",
@@ -37,5 +37,6 @@
       "tier": "Partner"
     }
   ],
-  "donorPrefs": {}
+  "donorPrefs": {},
+  "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
 }
