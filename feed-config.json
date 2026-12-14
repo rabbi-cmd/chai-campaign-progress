@@ -37,6 +37,25 @@
       "tier": "Partner"
     }
   ],
-  "donorPrefs": {},
+  "donorPrefs": {
+    "2668": {
+      "anonymous": false,
+      "publicName": "Arele Gopin",
+      "dedication": "Hatzlacha"
+    },
+    "2669": {
+      "anonymous": false,
+      "publicName": "Arele Gopin"
+    },
+    "2670": {
+      "anonymous": false,
+      "publicName": "Arele Gopin"
+    },
+    "2671": {
+      "anonymous": false,
+      "publicName": "Arele Gopin",
+      "dedication": "Good luck!"
+    }
+  },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
 }
