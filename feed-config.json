@@ -1,0 +1,41 @@
+{
+  "note": "Public config for the Double Impact live feed (api/feed on Vercel). No secrets and no anonymous donor names belong here. donorPrefs: contribution id -> {anonymous:true} or {anonymous:false, publicName}. includeContributionIds: Donate page gifts the Rabbi said to count. excludeContributionIds / excludeAmountsCents: test gifts. Amounts in cents.",
+  "goalCents": 18000000,
+  "poolCents": 9000000,
+  "showFrom": "2026-12-15T09:00:00-05:00",
+  "startAt": "2026-12-01T14:00:00-05:00",
+  "endAt": "2026-12-16T21:00:00-05:00",
+  "pageDescriptionPrefix": "Power a Year of Jewish Life",
+  "excludeContributionIds": [
+    2668
+  ],
+  "excludeAmountsCents": [
+    100
+  ],
+  "includeContributionIds": [],
+  "offline": [],
+  "wallMax": 300,
+  "matchers": [
+    {
+      "name": "Jessica & David Baazov",
+      "tier": "Visionary"
+    },
+    {
+      "name": "Wendy & Matthew Maschler",
+      "tier": "Pillar"
+    },
+    {
+      "name": "Anonymous",
+      "tier": "Pillar"
+    },
+    {
+      "name": "Cara & George Itzkovitz",
+      "tier": "Partner"
+    },
+    {
+      "name": "Lauren & Ethan Itzkovitz",
+      "tier": "Partner"
+    }
+  ],
+  "donorPrefs": {}
+}
