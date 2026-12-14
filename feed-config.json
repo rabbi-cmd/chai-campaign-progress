@@ -1,7 +1,7 @@
 {
   "note": "Public config for the Double Impact live feed (api/feed on Vercel). No secrets and no anonymous donor names belong here. donorPrefs: contribution id -> {anonymous:true} or {anonymous:false, publicName}. includeContributionIds: Donate page gifts the Rabbi said to count. excludeContributionIds / excludeAmountsCents: test gifts. Amounts in cents.",
-  "goalCents": 18000000,
-  "poolCents": 9000000,
+  "goalCents": 20000000,
+  "poolCents": 10000000,
   "showFrom": "2026-12-15T09:00:00-05:00",
   "startAt": "2026-12-01T14:00:00-05:00",
   "endAt": "2026-12-16T21:00:00-05:00",
