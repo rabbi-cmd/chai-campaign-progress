@@ -1,11 +1,11 @@
 {
-  "raisedCents": 0,
-  "matchCents": 0,
-  "totalCents": 0,
-  "goalCents": 18000000,
-  "poolCents": 9000000,
-  "giftCount": 0,
-  "donorCount": 0,
+  "raisedCents": 500,
+  "matchCents": 500,
+  "totalCents": 1000,
+  "goalCents": 20000000,
+  "poolCents": 10000000,
+  "giftCount": 1,
+  "donorCount": 1,
   "matchers": [
     {
       "name": "Jessica & David Baazov",
@@ -28,7 +28,7 @@
       "tier": "Partner"
     }
   ],
-  "updatedAt": "2026-12-13T16:45:34-05:00",
+  "updatedAt": "2026-12-14T13:02:05-05:00",
   "campaign": {
     "startAt": "2026-12-01T14:00:00-05:00",
     "endAt": "2026-12-16T21:00:00-05:00"
