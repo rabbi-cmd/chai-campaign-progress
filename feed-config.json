@@ -18,8 +18,7 @@
     2675,
     2676,
     2677,
-    2678,
-    2679
+    2678
   ],
   "excludeAmountsCents": [
     100
@@ -52,38 +51,38 @@
   "donorPrefs": {
     "2668": {
       "anonymous": false,
-      "publicName": "Arele Gopin",
+      "publicName": "Aaron Gopin",
       "dedication": "Hatzlacha"
     },
     "2669": {
       "anonymous": false,
-      "publicName": "Arele Gopin"
+      "publicName": "Aaron Gopin"
     },
     "2670": {
       "anonymous": false,
-      "publicName": "Arele Gopin"
+      "publicName": "Aaron Gopin"
     },
     "2671": {
       "anonymous": false,
-      "publicName": "Arele Gopin",
+      "publicName": "Aaron Gopin",
       "dedication": "Good luck!"
     },
     "2672": {
       "anonymous": false,
-      "publicName": "Arele Gopin",
+      "publicName": "Aaron Gopin",
       "dedication": "Good luck!"
     },
     "2673": {
       "anonymous": false,
-      "publicName": "Arele Gopin"
+      "publicName": "Aaron Gopin"
     },
     "2674": {
       "anonymous": false,
-      "publicName": "Arele Gopin"
+      "publicName": "Aaron Gopin"
     },
     "2675": {
       "anonymous": false,
-      "publicName": "Arele Gopin"
+      "publicName": "Aaron Gopin"
     },
     "2676": {
       "anonymous": false,
@@ -92,16 +91,20 @@
     },
     "2677": {
       "anonymous": false,
-      "publicName": "Arele Gopin",
+      "publicName": "Aaron Gopin",
       "dedication": "Gluck"
     },
     "2678": {
       "anonymous": false,
-      "publicName": "Arele Gopin"
+      "publicName": "Aaron Gopin"
     },
     "2679": {
       "anonymous": false,
       "publicName": "Arele Gopin"
+    },
+    "2684": {
+      "anonymous": false,
+      "publicName": "Aaron Gopin"
     }
   },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
