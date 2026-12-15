@@ -132,6 +132,10 @@
     },
     "2691": {
       "anonymous": true
+    },
+    "2692": {
+      "anonymous": false,
+      "publicName": "Ben Stern"
     }
   },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
