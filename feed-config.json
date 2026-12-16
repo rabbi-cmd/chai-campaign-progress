@@ -261,6 +261,15 @@
     },
     "2725": {
       "anonymous": true
+    },
+    "2726": {
+      "anonymous": false,
+      "publicName": "Ellen Hechtman",
+      "dedication": "Memory of Sheldon Hechtman"
+    },
+    "2727": {
+      "anonymous": false,
+      "publicName": "Aaron & Fran Wolkstein"
     }
   },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
