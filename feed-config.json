@@ -299,6 +299,14 @@
     "2735": {
       "anonymous": false,
       "publicName": "Jill & Mitch Kider"
+    },
+    "2736": {
+      "anonymous": true
+    },
+    "2737": {
+      "anonymous": false,
+      "publicName": "Stefan & Eve Joselowitz",
+      "dedication": "In loving memory of Jack and Connie Joselowitz"
     }
   },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
