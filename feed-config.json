@@ -231,6 +231,10 @@
     },
     "2716": {
       "anonymous": true
+    },
+    "2717": {
+      "anonymous": false,
+      "publicName": "Bobbie and Simon Gerstel"
     }
   },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
