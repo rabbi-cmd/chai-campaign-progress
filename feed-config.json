@@ -336,6 +336,27 @@
     },
     "2744": {
       "anonymous": true
+    },
+    "2745": {
+      "anonymous": false,
+      "publicName": "Warren Greenspoon"
+    },
+    "2746": {
+      "anonymous": false,
+      "publicName": "Wirtenberg Family"
+    },
+    "2747": {
+      "anonymous": false,
+      "publicName": "leonard and michelle weiss"
+    },
+    "2748": {
+      "anonymous": false,
+      "publicName": "Shirley Kaplan & Hillel Marans",
+      "dedication": "In honor of our son, Zachary & our daughter-in-law, Maxie."
+    },
+    "2749": {
+      "anonymous": false,
+      "publicName": "Delecia Esformes"
     }
   },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
