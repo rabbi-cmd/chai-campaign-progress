@@ -375,6 +375,11 @@
     },
     "2754": {
       "anonymous": true
+    },
+    "2755": {
+      "anonymous": false,
+      "publicName": "Roger Herman",
+      "dedication": "In honor of my mother Sandra Herman"
     }
   },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
