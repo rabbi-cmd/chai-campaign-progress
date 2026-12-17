@@ -53,38 +53,38 @@
   "donorPrefs": {
     "2668": {
       "anonymous": false,
-      "publicName": "Aaron Gopin",
+      "publicName": "Arele Gopin",
       "dedication": "Hatzlacha"
     },
     "2669": {
       "anonymous": false,
-      "publicName": "Aaron Gopin"
+      "publicName": "Arele Gopin"
     },
     "2670": {
       "anonymous": false,
-      "publicName": "Aaron Gopin"
+      "publicName": "Arele Gopin"
     },
     "2671": {
       "anonymous": false,
-      "publicName": "Aaron Gopin",
+      "publicName": "Arele Gopin",
       "dedication": "Good luck!"
     },
     "2672": {
       "anonymous": false,
-      "publicName": "Aaron Gopin",
+      "publicName": "Arele Gopin",
       "dedication": "Good luck!"
     },
     "2673": {
       "anonymous": false,
-      "publicName": "Aaron Gopin"
+      "publicName": "Arele Gopin"
     },
     "2674": {
       "anonymous": false,
-      "publicName": "Aaron Gopin"
+      "publicName": "Arele Gopin"
     },
     "2675": {
       "anonymous": false,
-      "publicName": "Aaron Gopin"
+      "publicName": "Arele Gopin"
     },
     "2676": {
       "anonymous": false,
@@ -93,12 +93,12 @@
     },
     "2677": {
       "anonymous": false,
-      "publicName": "Aaron Gopin",
+      "publicName": "Arele Gopin",
       "dedication": "Gluck"
     },
     "2678": {
       "anonymous": false,
-      "publicName": "Aaron Gopin"
+      "publicName": "Arele Gopin"
     },
     "2679": {
       "anonymous": false,
@@ -415,6 +415,9 @@
     "2766": {
       "anonymous": false,
       "publicName": "Louisa and Marc Liechtung"
+    },
+    "2767": {
+      "anonymous": true
     }
   },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
