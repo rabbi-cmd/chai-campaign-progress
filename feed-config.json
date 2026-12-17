@@ -386,6 +386,10 @@
     },
     "2757": {
       "anonymous": true
+    },
+    "2758": {
+      "anonymous": false,
+      "publicName": "Louis rosenthal"
     }
   },
   "showFromNote": "No pre-launch hold (Rabbi, Dec 14 1:00 PM): showFrom equals startAt, so gifts show right away."
