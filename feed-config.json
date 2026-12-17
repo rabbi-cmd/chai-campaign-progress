@@ -4,7 +4,7 @@
   "poolCents": 10000000,
   "showFrom": "2026-12-01T14:00:00-05:00",
   "startAt": "2026-12-01T14:00:00-05:00",
-  "endAt": "2026-12-16T21:00:00-05:00",
+  "endAt": "2026-12-31T23:59:59-05:00",
   "pageDescriptionPrefix": "Power a Year of Jewish Life",
   "excludeContributionIds": [
     2668,
@@ -20,7 +20,8 @@
     2677,
     2678,
     2679,
-    2684
+    2684,
+    2772
   ],
   "excludeAmountsCents": [
     100
